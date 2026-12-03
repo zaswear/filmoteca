@@ -20,8 +20,9 @@ if (!origin || !base || !outDir || !nextDir) {
   process.exit(1);
 }
 
-// Pages that only make sense with a login or that write data.
-const SKIP = [/\/api\//, /\/login/, /\/editar/, /\/nueva/, /\/admin/, /\/ajustes/, /\/_next\//];
+// Pages that write data. The login page is kept: the demo shows it, and
+// postprocess.mjs makes it let anyone in.
+const SKIP = [/\/api\//, /\/editar/, /\/nueva/, /\/admin/, /\/ajustes/, /\/_next\//];
 
 // Built with trailingSlash: every page URL ends in "/", files do not.
 const normalise = (p) => (p.endsWith("/") || /\.[a-z0-9]+$/i.test(p) ? p : `${p}/`);

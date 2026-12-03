@@ -98,7 +98,7 @@ const { PrismaClient } = require(client);
 const db = new PrismaClient();
 (async () => {
   const rows = await db.movie.findMany({ select: { id: true } });
-  const routes = ["/stats", "/watchlist", "/que-ver", "/descubrir", "/descubrir/sugerencias",
+  const routes = ["/login", "/stats", "/watchlist", "/que-ver", "/descubrir", "/descubrir/sugerencias",
     "/sugerencias"];
   fs.writeFileSync(extraFile, [...routes, ...rows.map((r) => `/peliculas/${r.id}`)].join("\n"));
 

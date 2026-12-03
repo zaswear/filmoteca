@@ -9,8 +9,8 @@ It's **one person per instance**: no sign-up, no social feed, no public
 profiles. You deploy your own, you sign in, that's it.
 
 **[See the demo →](https://zaswear.github.io/filmoteca/)** A read-only copy with
-sample data: real films and posters, invented ratings and dates. No login, and
-nothing you click is saved.
+sample data: real films and posters, invented ratings and dates. The login is a
+single button, and nothing you click is saved.
 
 ## What it does
 
@@ -25,7 +25,7 @@ nothing you click is saved.
 - **What to watch**, a natural-language picker: "something short from the 90s I
   haven't seen". It's the only part that uses AI, and it's optional.
 - **Statistics** — bars and a heatmap drawn in CSS, no charting library.
-- **Discover**: what's in cinemas, upcoming Blu-rays and themed lists.
+- **Discover**: what's in cinemas, suggestions and upcoming Blu-rays.
 - **An exportable postcard** of a film, with its rating and review, to share.
 - **PWA**: installs on your phone, and the shell works offline.
 

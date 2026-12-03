@@ -9,8 +9,8 @@ Es de **una sola persona por instancia**: no hay registro, ni muro social, ni
 perfiles públicos. Montas la tuya, entras con tu usuario y ya.
 
 **[Ver la demo →](https://zaswear.github.io/filmoteca/)** Una copia de solo lectura
-con datos de ejemplo: películas y carteles reales, notas y fechas inventadas. Sin
-login, y nada de lo que pulses se guarda.
+con datos de ejemplo: películas y carteles reales, notas y fechas inventadas. El
+login es un solo botón, y nada de lo que pulses se guarda.
 
 ## Qué hace
 
@@ -26,7 +26,7 @@ login, y nada de lo que pulses se guarda.
   visto». Es la única parte con IA, y es opcional.
 - **Estadísticas** — barras y mapa de calor dibujados en CSS, sin librería de
   gráficos.
-- **Descubrir**: cartelera, próximos Blu-ray y listas temáticas.
+- **Descubrir**: cartelera, sugerencias y próximos Blu-ray.
 - **Postal exportable** de una película, con su nota y su reseña, para compartir.
 - **PWA**: se instala en el móvil y la carcasa funciona sin conexión.
 
