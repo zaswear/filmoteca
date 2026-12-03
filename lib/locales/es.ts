@@ -54,7 +54,7 @@ export const es = {
   "ajustes.otros": "Otros",
   "ajustes.comprasBluray": "Compras Blu-ray",
   "ajustes.fuentesDescubrir": "Fuentes de Descubrir",
-  "ajustes.fuentesDescubrirTexto": "Cartelera, sugerencias, mubis y Top LGBT+",
+  "ajustes.fuentesDescubrirTexto": "Cartelera, sugerencias y mubis",
   "ajustes.cuenta": "Cuenta",
 
   // ── Buscador ────────────────────────────────────────────────────────────
@@ -288,17 +288,6 @@ export const es = {
   "postal.sinCritica": "Sin crítica escrita...",
 
 
-  // ── Top LGBTQ+ ──────────────────────────────────────────────────────────
-  "lgbt.errorRegistrar": "Error al registrar la película",
-  "lgbt.vacio": "No quedan películas en el top",
-  "lgbt.vacioAyuda":
-    "Las del top ya están en tu diario o las has ignorado. El top se regenera semanalmente.",
-  "lgbt.enPendientes": "En pendientes",
-  "lgbt.enWatchlist": "En watchlist",
-  "lgbt.watchlist": "Watchlist",
-  "lgbt.ignorar": "Ignorar esta película",
-  "lgbt.ocultarTrailer": "Ocultar tráiler",
-  "lgbt.verTrailer": "Ver tráiler",
 
   // ── Compras Blu-ray ─────────────────────────────────────────────────────
   "bluray.errorAnadir": "Error al añadir película",
@@ -468,16 +457,13 @@ export const es = {
   "404.texto": "La página que buscas no existe o fue eliminada.",
   "404.ir": "Ir a mis películas",
 
-  // ── Compras y Top LGBTQ+ ────────────────────────────────────────────────
+  // ── Compras ─────────────────────────────────────────────────────────────
   "compras.titulo": "Lista de compra Blu-ray",
   "compras.encabezado": "Compra de Blu-rays",
   "compras.subtitulo": "Novedades de la fuente y tu lista de la compra personalizada",
-  "topLgbt.titulo": "Top LGBTQ+ películas",
-  "topLgbt.encabezado": "Cine LGBTQ+",
-  "topLgbt.subtitulo": "Las películas de temática gay y queer mejor valoradas del año",
 
   // ── Descubrir ───────────────────────────────────────────────────────────
-  "descubrir.subtitulo": "Cuatro fuentes, dos acciones: a pendientes o descartar.",
+  "descubrir.subtitulo": "Tres fuentes, dos acciones: a pendientes o descartar.",
   "descubrir.verPendientes": "Ver mis pendientes",
 
 
@@ -493,7 +479,6 @@ export const es = {
   "tabs.enCines": "En cines",
   "tabs.sugerencias": "Sugerencias",
   "tabs.bluray": "Blu-ray",
-  "tabs.topLgbt": "Top LGBTQ+",
   "tabs.fuentes": "Fuentes",
   "nota.slider": "Mi puntuación, de 0 a 10 con un decimal",
   "nota.campo": "Mi puntuación, escrita",

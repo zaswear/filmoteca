@@ -5,7 +5,6 @@ import { Sidebar } from "./sidebar";
 import { SearchCommand, SearchTrigger } from "./search-command";
 import { Logo } from "./logo";
 import { LiveRegion } from "@/components/ui/live-region";
-import { RainbowGradient } from "@/components/ui/rainbow-gradient";
 import { Menu, Home, Film, Compass, BarChart3, Plus } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
@@ -105,9 +104,6 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       {/* Región de anuncios única para lectores de pantalla. Los componentes
           no la importan: llaman a anunciar() desde donde estén. */}
       <LiveRegion />
-
-      {/* Gradiente LGBT global único */}
-      <RainbowGradient id="rainbow-gradient" />
 
       {/* Overlay mobile */}
       {open && (

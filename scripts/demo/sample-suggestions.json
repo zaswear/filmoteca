@@ -1,0 +1,118 @@
+[
+  {
+    "tmdbId": 671,
+    "imdbId": "tt0241527",
+    "title": "Harry Potter y la piedra filosofal",
+    "year": 2001,
+    "rating": 7.9,
+    "plot": "Harry Potter es un huérfano que vive con sus desagradables tíos, los Dursley, y su repelente primo Dudley. Se acerca su undécimo cumpleaños y tiene pocas esperanzas de recibir algún regalo, ya que nunca nadie se acuerda de él. Sin embargo, pocos días antes de su cumpleaños, una serie de misteriosas cartas dirigidas a él y escritas con una estridente tinta verde rompen la monotonía de su vida: Harry es un mago y sus padres también lo eran.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/3MKK7vAJLtSkBTABMTjxf6TOCo3.jpg",
+    "genres": [
+      "Aventura",
+      "Fantasía"
+    ],
+    "trailerKey": "WE4AJuIvG1Y"
+  },
+  {
+    "tmdbId": 129,
+    "imdbId": "tt0245429",
+    "title": "El viaje de Chihiro",
+    "year": 2001,
+    "rating": 8.5,
+    "plot": "Durante el traslado de su familia a los suburbios, una niña de 10 años de edad deambula por un mundo gobernado por dioses, brujas y espíritus, y donde los humanos se convierten en bestias.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/2RcxjDykOssx4SfqshewyI9vfSl.jpg",
+    "genres": [
+      "Animación",
+      "Familia",
+      "Fantasía"
+    ],
+    "trailerKey": "5Fgq4Osh6XQ"
+  },
+  {
+    "tmdbId": 872585,
+    "imdbId": "tt15398776",
+    "title": "Oppenheimer",
+    "year": 2023,
+    "rating": 8,
+    "plot": "Película sobre el físico J. Robert Oppenheimer y su papel como desarrollador de la bomba atómica. Basada en el libro 'American Prometheus: The Triumph and Tragedy of J. Robert Oppenheimer' de Kai Bird y Martin J. Sherwin.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/mJRUREPjTqqMEKwEiM2sdmIGngz.jpg",
+    "genres": [
+      "Drama",
+      "Historia",
+      "Bélica"
+    ],
+    "trailerKey": "JpUd4BS7yI0"
+  },
+  {
+    "tmdbId": 1417,
+    "imdbId": "tt0457430",
+    "title": "El laberinto del fauno",
+    "year": 2006,
+    "rating": 7.8,
+    "plot": "En la España falangista de 1944, una joven aficionada a los libros e hijastra de un sádico oficial del ejército huye a un misterioso pero cautivador mundo de fantasía.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/gWPkUFGlO7ZIiArUcWRBmvAwVjB.jpg",
+    "genres": [
+      "Fantasía",
+      "Drama",
+      "Bélica"
+    ],
+    "trailerKey": "NEg7u3boJhU"
+  },
+  {
+    "tmdbId": 13223,
+    "imdbId": "tt1205489",
+    "title": "Gran Torino",
+    "year": 2008,
+    "rating": 8,
+    "plot": "Walt Kowalski, un veterano de la guerra de Corea, es un obrero jubilado del sector del automóvil. Su máxima pasión es cuidar de su más preciado tesoro: un coche Gran Torino de 1972. Es un hombre inflexible y con una voluntad de hierro, al que le cuesta trabajo asimilar los cambios que se producen a su alrededor. Sin embargo, las circustancias harán que se vea obligado a replantearse sus ideas.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/7w54KRHdRokgXqxL59GKVau8e6l.jpg",
+    "genres": [
+      "Drama"
+    ],
+    "trailerKey": "U_bZWFLTp-c"
+  },
+  {
+    "tmdbId": 38757,
+    "imdbId": "tt0398286",
+    "title": "Enredados",
+    "year": 2010,
+    "rating": 7.6,
+    "plot": "Flynn Rider, el más buscado -y encantador- bandido del reino, se esconde en una misteriosa torre y allí se encuentra con Rapunzel, una bella y avispada adolescente con una cabellera dorada de 21 metros de largo, que vive encerrada allí desde hace años. Ambos sellan un pacto y a partir de ese momento la pareja vivirá emocionantes aventuras en compañía de un caballo superpolicía, un camaleón sobreprotector y una ruda pandilla de matones",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/z5kvXWek4smCyeWBDJQkT5sLc9T.jpg",
+    "genres": [
+      "Animación",
+      "Familia",
+      "Aventura"
+    ],
+    "trailerKey": "ee3XOCH-pok"
+  },
+  {
+    "tmdbId": 120467,
+    "imdbId": "tt2278388",
+    "title": "El gran hotel Budapest",
+    "year": 2014,
+    "rating": 8,
+    "plot": "El Sr. Gustave H., un legendario conserje de un famoso hotel europeo de entreguerras, entabla amistad con Zero Moustafa, un joven empleado al que convierte en su protegido. La historia trata sobre el robo y la recuperación de una pintura renacentista de valor incalculable y sobre la batalla que enfrenta a los miembros de una familia por una inmensa fortuna. Como telón de fondo, los levantamientos que transformaron Europa durante la primera mitad del siglo XX.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/1wk0vpNCX5T40KsGQKjfoDAhmJw.jpg",
+    "genres": [
+      "Comedia",
+      "Drama"
+    ],
+    "trailerKey": "b7Dg35LBGBc"
+  },
+  {
+    "tmdbId": 634649,
+    "imdbId": "tt10872600",
+    "title": "Spider-Man: No Way Home",
+    "year": 2021,
+    "rating": 7.9,
+    "plot": "Peter Parker es desenmascarado y por tanto no es capaz de separar su vida normal de los enormes riesgos que conlleva ser un súper héroe. Cuando pide ayuda a Doctor Strange, los riesgos pasan a ser aún más peligrosos, obligándole a descubrir lo que realmente significa ser Spider-Man.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/accAPImdjUwgNgocDNWXCGFEcvL.jpg",
+    "genres": [
+      "Acción",
+      "Aventura",
+      "Ciencia ficción"
+    ],
+    "trailerKey": "Df00ZNYEcAY"
+  }
+]

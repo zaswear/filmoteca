@@ -10,7 +10,6 @@ const FUENTES = [
   { href: "/descubrir/cartelera", label: t("tabs.enCines") },
   { href: "/descubrir/sugerencias", label: t("tabs.sugerencias") },
   { href: "/descubrir/bluray", label: t("tabs.bluray") },
-  { href: "/descubrir/lgbt", label: t("tabs.topLgbt") },
 ];
 
 export function DescubrirTabs() {

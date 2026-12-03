@@ -52,7 +52,7 @@ export const en: Record<keyof typeof es, string> = {
   "ajustes.otros": "Other",
   "ajustes.comprasBluray": "Blu-ray purchases",
   "ajustes.fuentesDescubrir": "Discover sources",
-  "ajustes.fuentesDescubrirTexto": "Cinema listings, suggestions, mubis and LGBTQ+ Top",
+  "ajustes.fuentesDescubrirTexto": "Cinema listings, suggestions and mubis",
   "ajustes.cuenta": "Account",
 
   // ── Search ──────────────────────────────────────────────────────────────
@@ -286,17 +286,6 @@ export const en: Record<keyof typeof es, string> = {
   "postal.sinCritica": "No review written...",
 
 
-  // ── LGBTQ+ Top ──────────────────────────────────────────────────────────
-  "lgbt.errorRegistrar": "Couldn't log the film",
-  "lgbt.vacio": "No films left in the top",
-  "lgbt.vacioAyuda":
-    "The ones in the top are already in your diary or you've dismissed them. The top is rebuilt weekly.",
-  "lgbt.enPendientes": "On your watchlist",
-  "lgbt.enWatchlist": "On your watchlist",
-  "lgbt.watchlist": "Watchlist",
-  "lgbt.ignorar": "Dismiss this film",
-  "lgbt.ocultarTrailer": "Hide trailer",
-  "lgbt.verTrailer": "Watch trailer",
 
   // ── Blu-ray purchases ───────────────────────────────────────────────────
   "bluray.errorAnadir": "Couldn't add the film",
@@ -466,16 +455,13 @@ export const en: Record<keyof typeof es, string> = {
   "404.texto": "The page you're after doesn't exist, or it was deleted.",
   "404.ir": "Go to my films",
 
-  // ── Purchases and LGBTQ+ Top ────────────────────────────────────────────
+  // ── Purchases ───────────────────────────────────────────────────────────
   "compras.titulo": "Blu-ray shopping list",
   "compras.encabezado": "Buying Blu-rays",
   "compras.subtitulo": "New releases from the source and your own shopping list",
-  "topLgbt.titulo": "Top LGBTQ+ films",
-  "topLgbt.encabezado": "LGBTQ+ cinema",
-  "topLgbt.subtitulo": "The best-rated gay and queer films of the year",
 
   // ── Discover ────────────────────────────────────────────────────────────
-  "descubrir.subtitulo": "Four sources, two actions: add to the watchlist or drop it.",
+  "descubrir.subtitulo": "Three sources, two actions: add to the watchlist or drop it.",
   "descubrir.verPendientes": "See my watchlist",
 
 
@@ -491,7 +477,6 @@ export const en: Record<keyof typeof es, string> = {
   "tabs.enCines": "In cinemas",
   "tabs.sugerencias": "Suggestions",
   "tabs.bluray": "Blu-ray",
-  "tabs.topLgbt": "LGBTQ+ Top",
   "tabs.fuentes": "Sources",
   "nota.slider": "My rating, 0 to 10 with one decimal",
   "nota.campo": "My rating, typed",
