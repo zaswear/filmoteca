@@ -19,8 +19,8 @@ interface NavGroup {
   items: NavItem[];
 }
 
-// Cuatro destinos y una acción. Antes eran trece entradas, y seis de ellas
-// —cartelera, pendientes, ¿qué veo?, sugerencias, lanzamientos y Top LGBT+—
+// Cuatro destinos y una acción. Antes eran doce entradas, y cinco de ellas
+// —cartelera, pendientes, ¿qué veo?, sugerencias y lanzamientos—
 // contestaban la misma pregunta desde fuentes distintas: ahora son pestañas
 // dentro de Descubrir. Registrar deja de ser un sitio y pasa a ser el botón
 // que hay arriba, porque es LA acción de un diario, no un lugar al que ir.

@@ -8,7 +8,9 @@ te pareció — y los datos se quedan en tu base de datos, no en la de nadie má
 Es de **una sola persona por instancia**: no hay registro, ni muro social, ni
 perfiles públicos. Montas la tuya, entras con tu usuario y ya.
 
-> Sin capturas todavía. Si montas una instancia y quieres aportar una, abre un issue.
+**[Ver la demo →](https://zaswear.github.io/filmoteca/)** Una copia de solo lectura
+con datos de ejemplo: películas y carteles reales, notas y fechas inventadas. Sin
+login, y nada de lo que pulses se guarda.
 
 ## Qué hace
 
@@ -190,6 +192,25 @@ prisma/           schema y migraciones
 scripts/          utilidades sueltas (importadores, backfills)
 export_imdb/      tus CSV de IMDb — gitignored
 ```
+
+## Demo
+
+La demo es una foto estática de un build real, publicada en GitHub Pages desde la
+rama `gh-pages`. Para rehacerla hace falta una Filmoteca de la que sacar las
+películas y un Postgres vacío para la demo:
+
+```bash
+# 1. Copiar las películas, con las notas barajadas, las fechas inventadas y sin reseñas
+SOURCE_DATABASE_URL=postgres://…tu-instancia… \
+DATABASE_URL=postgres://…base-demo-vacía… \
+node scripts/demo/seed.mjs
+
+# 2. Compilar sin login, recorrer todas las páginas y guardarlas como HTML estático
+DATABASE_URL=postgres://…base-demo-vacía… scripts/demo/build.sh demo-dist
+```
+
+`seed.mjs` explica qué se copia y qué se inventa. El build parchea una copia
+temporal de la app, nunca la app.
 
 ## Contribuir
 

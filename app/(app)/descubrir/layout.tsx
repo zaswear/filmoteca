@@ -3,8 +3,8 @@ import { DescubrirTabs } from "@/components/layout/descubrir-tabs";
 
 import { t } from "@/lib/i18n";
 /**
- * Descubrir reúne las cuatro fuentes que antes eran cuatro entradas del menú
- * —cartelera, sugerencias, lanzamientos Blu-ray y Top LGBT+— porque todas
+ * Descubrir reúne las tres fuentes que antes eran tres entradas del menú
+ * —cartelera, sugerencias y lanzamientos Blu-ray— porque todas
  * contestan la misma pregunta y en todas haces lo mismo: mandar a pendientes o
  * descartar. Una fuente nueva es una pestaña, no una entrada del menú.
  */

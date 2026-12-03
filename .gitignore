@@ -54,3 +54,7 @@ scripts/.backfill-watched-dates.json
 export_imdb/*.csv
 import_data/*.csv
 !import_data/ejemplo.csv
+
+# Demo build (scripts/demo)
+.demo-work/
+demo-dist/

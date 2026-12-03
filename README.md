@@ -8,8 +8,9 @@ thought — and the data stays in your own database, not in someone else's.
 It's **one person per instance**: no sign-up, no social feed, no public
 profiles. You deploy your own, you sign in, that's it.
 
-> No screenshots yet. If you run an instance and want to contribute one, open an
-> issue.
+**[See the demo →](https://zaswear.github.io/filmoteca/)** A read-only copy with
+sample data: real films and posters, invented ratings and dates. No login, and
+nothing you click is saved.
 
 ## What it does
 
@@ -192,6 +193,25 @@ prisma/           schema and migrations
 scripts/          one-off utilities (importers, backfills)
 export_imdb/      your IMDb CSVs — gitignored
 ```
+
+## Demo
+
+The demo is a static snapshot of a real build, published on GitHub Pages from
+the `gh-pages` branch. To rebuild it you need a running Filmoteca to take the
+films from and an empty Postgres for the demo:
+
+```bash
+# 1. Copy the films, with ratings shuffled, dates invented and reviews dropped
+SOURCE_DATABASE_URL=postgres://…your-instance… \
+DATABASE_URL=postgres://…empty-demo-db… \
+node scripts/demo/seed.mjs
+
+# 2. Build without login, crawl every page and save it as static HTML
+DATABASE_URL=postgres://…empty-demo-db… scripts/demo/build.sh demo-dist
+```
+
+`seed.mjs` explains what is copied and what is made up. The build patches a
+temporary copy of the app, never the app itself.
 
 ## Contributing
 
