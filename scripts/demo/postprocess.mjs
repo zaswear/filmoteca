@@ -10,8 +10,11 @@
 //     for RSC payloads that do not exist here;
 //   - a click guard on the buttons that would write data (add to watchlist,
 //     recommend, mark as watched…): they show a "read-only demo" note instead;
+//   - a pretend login: until you sign in, every page sends you to the login
+//     page, which lets in any username and password (kept for the browser
+//     tab, in sessionStorage); "sign out" takes you back to it;
 //   - CSS that hides what writes data (log a film, edit, delete, settings,
-//     sign out, search);
+//     search);
 // and a small "demo" badge at the bottom right.
 
 import fs from "node:fs";
@@ -21,6 +24,10 @@ const [outDir, base] = process.argv.slice(2);
 const REPO = "https://github.com/zaswear/filmoteca";
 
 const head = `<script>(()=>{
+const LOGIN="${base}/login/",KEY="filmoteca-demo-login";
+const signedIn=()=>{try{return sessionStorage.getItem(KEY)==="1"}catch{return true}};
+const here=location.pathname;
+if(here!==LOGIN&&!signedIn()){location.replace(LOGIN+"?callbackUrl="+encodeURIComponent(here+location.hash));return}
 const json=(b,s=200)=>Promise.resolve(new Response(JSON.stringify(b),{status:s,headers:{"content-type":"application/json"}}));
 const f=window.fetch;
 window.fetch=function(i,o){const u=typeof i==="string"?i:(i&&i.url)||String(i);
@@ -28,6 +35,14 @@ if(u.includes("/api/auth/session"))return json({});
 if(u.includes("/api/cartelera"))return f("${base}/demo-cartelera.json");
 if(u.includes("/api/"))return json({error:"Read-only demo"},503);
 return f.apply(this,arguments)};
+const enter=()=>{try{sessionStorage.setItem(KEY,"1")}catch{}
+const next=new URLSearchParams(location.search).get("callbackUrl")||"";
+location.assign(next.startsWith("${base}/")&&!next.startsWith(LOGIN)?next:"${base}/")};
+if(here===LOGIN){
+document.addEventListener("submit",e=>{e.preventDefault();e.stopPropagation();enter()},true);
+document.addEventListener("click",e=>{if(e.target.closest&&e.target.closest("form button[type=submit]")){e.preventDefault();e.stopPropagation();enter()}},true);}
+document.addEventListener("click",e=>{if(!(e.target.closest&&e.target.closest("button:has(.lucide-log-out)")))return;
+e.preventDefault();e.stopPropagation();try{sessionStorage.removeItem(KEY)}catch{}location.assign(LOGIN)},true);
 document.addEventListener("click",e=>{const a=e.target.closest&&e.target.closest("a[href]");
 if(!a||a.target==="_blank"||e.metaKey||e.ctrlKey||e.shiftKey||e.button!==0)return;
 const u=new URL(a.href,location.href);if(u.origin!==location.origin)return;
@@ -43,8 +58,9 @@ e.preventDefault();e.stopPropagation();toast()},true);
 })();</script>
 <style>
 a[href*="/peliculas/nueva"],a[href*="/ajustes"],a[href*="/editar"],
-:is(a,button):has(.lucide-pencil),button:has(.lucide-trash-2),button:has(.lucide-log-out),
+:is(a,button):has(.lucide-pencil),button:has(.lucide-trash-2),
 button:has(.lucide-search){display:none!important}
+form:has(#username)::after{content:"Demo: entra con cualquier usuario y contraseña.";display:block;margin-top:1.25rem;text-align:center;font:500 12px/1.4 ui-monospace,monospace;color:var(--text-faint,#8a847c)}
 .demo-badge{position:fixed;right:16px;bottom:16px;z-index:9999;display:flex;gap:.6em;align-items:center;
 padding:.55em .9em;border-radius:999px;background:#1a1714;color:#f3efe8;font:500 12px/1.2 ui-monospace,monospace;
 box-shadow:0 4px 14px rgba(0,0,0,.18)}
