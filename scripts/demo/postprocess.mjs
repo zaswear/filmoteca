@@ -11,8 +11,8 @@
 //   - a click guard on the buttons that would write data (add to watchlist,
 //     recommend, mark as watched…): they show a "read-only demo" note instead;
 //   - a pretend login: until you sign in, every page sends you to the login
-//     page, which lets in any username and password (kept for the browser
-//     tab, in sessionStorage); "sign out" takes you back to it;
+//     page, reduced to a single "sign in" button (kept for the browser tab, in
+//     sessionStorage); "sign out" takes you back to it;
 //   - CSS that hides what writes data (log a film, edit, delete, settings,
 //     search);
 // and a small "demo" badge at the bottom right.
@@ -60,7 +60,7 @@ e.preventDefault();e.stopPropagation();toast()},true);
 a[href*="/peliculas/nueva"],a[href*="/ajustes"],a[href*="/editar"],
 :is(a,button):has(.lucide-pencil),button:has(.lucide-trash-2),
 button:has(.lucide-search){display:none!important}
-form:has(#username)::after{content:"Demo: entra con cualquier usuario y contraseña.";display:block;margin-top:1.25rem;text-align:center;font:500 12px/1.4 ui-monospace,monospace;color:var(--text-faint,#8a847c)}
+form:has(#username)>div:has(input){display:none!important}
 .demo-badge{position:fixed;right:16px;bottom:16px;z-index:9999;display:flex;gap:.6em;align-items:center;
 padding:.55em .9em;border-radius:999px;background:#1a1714;color:#f3efe8;font:500 12px/1.2 ui-monospace,monospace;
 box-shadow:0 4px 14px rgba(0,0,0,.18)}
